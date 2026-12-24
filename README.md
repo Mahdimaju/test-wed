@@ -1,3 +1,4 @@
 # test-wed
 #tidak ada ide untuk hari ini
 # day 2 tak ada ide
+# day 3 
